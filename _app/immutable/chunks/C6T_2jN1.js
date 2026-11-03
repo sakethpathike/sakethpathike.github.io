@@ -336,6 +336,10 @@ hitting 404 MB (although it's peak and not average) isn't good and might nuke th
 exception, especially on low-end devices, while streaming the bytes might be a better solution than allocating
 everything once, but it doesn't exist yet within \`monolith\`.
 
+_UPDATE: See <a href="#current-state-of-capture">Current state of the capturing mechanism</a> for
+how <a href="https://github.com/sakethpathike/kapture">kapture</a> solves this issue and brings peak memory usage down
+to ~220.6 MB (~45% less memory usage) for the same links capture_
+
 CPU usage remained normal (the app's usage is the green graph inside the Profiler's CPU timeline).
 
 Logs:
@@ -803,21 +807,22 @@ It didn't really affect a lot except that deadlock with JNI exceptions, which wa
 
 ---
 
-<Badge>Current state of web-capture (v0.20.0+)</Badge>
+<span id="current-state-of-capture"><Badge>Current state of web-capture (v0.20.0+)</Badge></span>
 
 The above implementation worked across v0.18.0 and v0.19.0. Now the only issue with this system is memory usage,
 especially on Android. To fix this, I can either fix things in capture-core or rewrite monolith's implementation in
-Kotlin with a better implementation. Of course, I did the latter. [kapture](https://github.com/sakethpathike/kapture) is a Kotlin Multiplatform library that's
-essentially based on monolith's implementation, but kapture uses temp files during archiving instead of holding
-everything in memory, and streams Base64 instead of encoding everything at once with bit manipulation. The rest of the
-process stays linear in time.
+Kotlin with a better implementation. Of course, I did the latter. [kapture](https://github.com/sakethpathike/kapture) is
+a Kotlin Multiplatform library that's essentially based on monolith's implementation, but kapture uses temp files during
+archiving instead of holding everything in memory, and streams Base64 instead of encoding everything at once with bit
+manipulation. The rest of the process stays linear in time.
 
-I've tested against the same pages I tested earlier for monolith memory usage. This reduces memory consumption by ~36%
-at peak, with the tradeoff being file I/O calls that were never made with monolith. But at least this way, we consume
-less memory compared to previous implementation. So it's either that or this, we gotta pick one either
-way.
+I've tested against the same pages I tested earlier for monolith memory usage. This reduces memory consumption by ~45%
+at peak and lowers peak memory usage to ~220.6 MB from ~404 MB, with the tradeoff being file I/O calls that were never
+made with monolith. But at least this way, we consume less memory compared to the previous implementation. So it's
+either that or this; we gotta pick one either way.
 
-![kapture-cpu-mem-usage](/images/web-capture-in-linkora/kapture-cpu-mem-usage.png)
+![alt|caption=CPU and memory timeline during peak usage with kapture](/images/web-capture-in-linkora/kapture-cpu-mem-peak-usage.jpg)
+![alt|caption=Timeline during captures when using kapture](/images/web-capture-in-linkora/kapture-cpu-mem-usage.jpg)
 
 ---
 
