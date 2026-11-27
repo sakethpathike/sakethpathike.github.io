@@ -1,4 +1,4 @@
-import{$ as e,C as t,G as n,K as r,T as i,U as a,V as o,a as s,et as c,it as l,j as u}from"../chunks/BZpmPeOn.js";import"../chunks/D1hYfEew.js";import{t as d}from"../chunks/DkgHPvYd.js";import{t as f}from"../chunks/CPN26mfg.js";var p=`:root {
+import{C as e,J as t,K as n,T as r,W as i,Y as a,a as o,j as s,nt as c,rt as l,st as u}from"../chunks/ClwtgC-L.js";import"../chunks/CFKVnMbq.js";import{t as d}from"../chunks/CilH7691.js";import"../chunks/CRXgZ7bN.js";import{t as f}from"../chunks/yhGzof74.js";var p=`:root {
     --font-text: 'Schibsted Grotesk', sans-serif;
     --font-heading: 'JetBrains Mono', monospace;
     --h-family: var(--font-heading);
@@ -113,7 +113,7 @@ a {
 * {
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
-}`,m=i(`<div class="misc-container svelte-1ago2e9"><p class="svelte-1ago2e9">This site was originally built using <a href="https://github.com/sakethpathike/kapsule" target="_blank" rel="noopener noreferrer">kapsule</a>.
+}`,m=r(`<div class="misc-container svelte-1ago2e9"><p class="svelte-1ago2e9">This site was originally built using <a href="https://github.com/sakethpathike/kapsule" target="_blank" rel="noopener noreferrer">kapsule</a>.
             and a few other pieces, which turned into a custom SSG called <a href="https://github.com/sakethpathike/kamp" target="_blank" rel="noopener noreferrer">kamp</a>.
             It served well for a while, but making
             the static snapshot logic keep up with every single change just wasn't practical long-term. It got archived
@@ -123,8 +123,8 @@ a {
                 4.0</a>.
             You can share and adapt the material, provided you give appropriate credit.</p> <h3 class="svelte-1ago2e9">Art & Assets</h3> <p class="svelte-1ago2e9">Secretary bird artwork, which is used for the favicon and Open Graph images, is by <a href="https://www.linkedin.com/in/maxime-budar-634795252/" target="_blank" rel="noopener noreferrer">Maxime
             Budar</a> (used under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>). Check out <a href="https://www.artstation.com/maximebudar" target="_blank" rel="noopener noreferrer">his
-            ArtStation</a> for more amazing artworks.</p> <details class="svelte-1ago2e9"><summary class="svelte-1ago2e9"><h3 class="svelte-1ago2e9">Typography</h3></summary> <ul class="typography-list svelte-1ago2e9"><li class="svelte-1ago2e9">Headings & Code: <a href="https://fonts.google.com/specimen/JetBrains+Mono" target="_blank" rel="noopener noreferrer">JetBrains Mono</a></li> <li class="svelte-1ago2e9">Body: <a href="https://fonts.google.com/specimen/Schibsted+Grotesk" target="_blank" rel="noopener noreferrer">Schibsted Grotesk</a></li></ul></details> <details class="svelte-1ago2e9"><summary class="svelte-1ago2e9"><h3 class="svelte-1ago2e9">Color Scheme</h3></summary> <div class="theme-blocks svelte-1ago2e9"><!> <!></div></details></div>`);function h(i,h){c(h,!1);let g=n(``),_=n(``),v=p.match(/body\.theme-dark\s*{([^}]+)}/);v&&r(g,v[1].trim().split(`
+            ArtStation</a> for more amazing artworks.</p> <details class="svelte-1ago2e9"><summary class="svelte-1ago2e9"><h3 class="svelte-1ago2e9">Typography</h3></summary> <ul class="typography-list svelte-1ago2e9"><li class="svelte-1ago2e9">Headings & Code: <a href="https://fonts.google.com/specimen/JetBrains+Mono" target="_blank" rel="noopener noreferrer">JetBrains Mono</a></li> <li class="svelte-1ago2e9">Body: <a href="https://fonts.google.com/specimen/Schibsted+Grotesk" target="_blank" rel="noopener noreferrer">Schibsted Grotesk</a></li></ul></details> <details class="svelte-1ago2e9"><summary class="svelte-1ago2e9"><h3 class="svelte-1ago2e9">Color Scheme</h3></summary> <div class="theme-blocks svelte-1ago2e9"><!> <!></div></details></div>`);function h(r,h){l(h,!1);let g=t(``),_=t(``),v=p.match(/body\.theme-dark\s*{([^}]+)}/);v&&a(g,v[1].trim().split(`
 `).map(e=>e.trim()).join(`
-`));let y=p.match(/body\.theme-light\s*{([^}]+)}/);y&&r(_,y[1].trim().split(`
+`));let y=p.match(/body\.theme-light\s*{([^}]+)}/);y&&a(_,y[1].trim().split(`
 `).map(e=>e.trim()).join(`
-`)),s(),d(i,{currentBaseRoute:`misc`,meta:{ogImageSrc:`https://sakethpathike.github.io/images/misc.png`},children:(e,n)=>{var r=m(),i=a(o(r),14),s=a(o(i),2),c=o(s);f(c,{filename:`dark`,get text(){return u(g)}}),f(a(c,2),{filename:`light`,get text(){return u(_)}}),l(s),l(i),l(r),t(e,r)},$$slots:{default:!0}}),e()}export{h as component};
+`)),o(),d(r,{currentBaseRoute:`misc`,meta:{ogImageSrc:`https://sakethpathike.github.io/images/misc.png`},children:(t,r)=>{var a=m(),o=n(i(a),14),c=n(i(o),2),l=i(c);f(l,{filename:`dark`,get text(){return s(g)}}),f(n(l,2),{filename:`light`,get text(){return s(_)}}),u(c),u(o),u(a),e(t,a)},$$slots:{default:!0}}),c()}export{h as component};
